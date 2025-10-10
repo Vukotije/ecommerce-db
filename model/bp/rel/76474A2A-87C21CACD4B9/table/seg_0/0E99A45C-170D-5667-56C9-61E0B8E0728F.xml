@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0E99A45C-170D-5667-56C9-61E0B8E0728F" name="Garancija">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>9DCFF83D-E7FF-E6B7-282B-9724B2A181B5</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_garancije" id="43689CF8-F754-C391-766E-0607683459C1">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>1577710E-7B1A-EAD7-E209-718640ADD550</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ogranicenja" id="ACD78174-63E3-A2E3-57C9-5B5D75B21C97">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>956399A8-9E7F-4AA3-759F-C3F9FA055DD5</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>128</dataTypeSize>
+<ownDataTypeParameters>128,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tip_garancije" id="787116D5-A405-8DA5-A75E-6C9EF6836818">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>D8404C8B-53B4-EAFA-13E2-1709462462AB</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<listOfValues>
+<valueDef value="prodavačka" description=""/>
+<valueDef value="proizvođačka" description=""/>
+</listOfValues>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="trajanje_meseci" id="38497A1F-4934-4733-6000-05AB803F2F9D">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>C797C845-1792-E5C9-6998-7CA7B9D685A2</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="uslovi" id="8A70B4D1-1304-C775-8D03-68C3B12AA0E2">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>C4A38692-EBB5-7D6C-16DF-5C80832C0F9B</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>128</dataTypeSize>
+<ownDataTypeParameters>128,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C7FAFA3B-EE4E-8662-AA11-D3C89FFC0CA3" name="Garancija_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>34D4FBF6-1970-5CD2-ED73-41C859778712</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="43689CF8-F754-C391-766E-0607683459C1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

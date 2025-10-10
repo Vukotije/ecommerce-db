@@ -1,0 +1,68 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5F6E8D00-C285-AA39-1419-60B9DE763AE3" name="Popust">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>F83A6C4E-FB11-1709-D238-4657AF9E763F</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>ppst</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="datum_isteka" id="C6FAA17C-2BE1-594E-23FE-B5C7A84D6F15">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>520D73F2-3833-93D7-4FE4-E57B19DBA212</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tip_popusta" id="06CA75A9-4FC6-E28D-D65B-22C7A980B440">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>D55153AE-D61D-9778-DB26-981D49F67C5E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<listOfValues>
+<valueDef value="besplatna dostava" description=""/>
+<valueDef value="fiksni iznos" description=""/>
+<valueDef value="procentualni" description=""/>
+</listOfValues>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="vrednost" id="572AA8CB-8EE0-04A8-B4AF-4AEB6DCD9338">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>3F554199-A564-EF36-0E06-3017FBB33CEE</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="59C15F1F-2508-993D-6CB9-2FDE1F203931" name="Popust_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>9A010E44-0FB4-B4AE-E933-313A20767F33</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C6FAA17C-2BE1-594E-23FE-B5C7A84D6F15"/>
+<colUsage columnID="572AA8CB-8EE0-04A8-B4AF-4AEB6DCD9338"/>
+<colUsage columnID="06CA75A9-4FC6-E28D-D65B-22C7A980B440"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

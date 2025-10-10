@@ -1,0 +1,185 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DFEB8922-D2A4-5AAA-B76E-6CF8516585A5" name="Porudzbina">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>CEBA97B5-943A-1294-5CC5-E4A2710D588E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>prdzb</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idpor" id="8137D84B-DA36-8D29-13B9-4A97DEAE202E">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>41D17606-C5F0-1DD1-CC7F-EF4E969C7A5A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="datum_kreiranja" id="9A81D6FD-7A8D-DE37-9570-1EC2CC69B59B">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>B560C1C9-236B-D941-8B59-FCEFD9AD4CAF</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status" id="AB32DFE0-5215-EBD1-0942-A8D9653CD42E">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>2957B510-1CE1-26D3-4860-C5EA71EA3A00</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<listOfValues>
+<valueDef value="isporučena" description=""/>
+<valueDef value="nova" description=""/>
+<valueDef value="otkazana" description=""/>
+<valueDef value="poslata" description=""/>
+<valueDef value="u obradi" description=""/>
+</listOfValues>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ukupna_cena" id="BCDCC42E-074E-D7DE-13BD-EEE486F6A256">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>C64B5DD5-AF07-05ED-DEEC-7CADDD52EE70</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kupac_email" id="70582635-A4DB-D4DA-CCB9-C016B9EDACA7">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>3CA32A62-FA1A-4948-0E04-5C78AC662E9E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="766CCD0E-14A0-7A9F-7986-0FBF56B512F7" referredColumn="D887020E-E02C-AEDC-2990-C3A4E1E015B6"/>
+</associations>
+</Column>
+<Column name="Adresa_ulica" id="2DF01D3F-2B16-11E6-354F-187A3B774E11">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>6A5D682F-1589-CA10-476A-8B3C96232781</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2F780F84-069A-219B-C974-29C8CC1E25F5" referredColumn="EA1F4796-1294-0EE5-5D42-3FBF4BA55A13"/>
+</associations>
+</Column>
+<Column name="Adresa_grad" id="5F3E74FC-07B9-FB44-3D0C-DB4444903C07">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>5BE8636B-1EDE-CFFB-7118-74C4A5C795A1</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2F780F84-069A-219B-C974-29C8CC1E25F5" referredColumn="0E77FBE4-0712-3593-B5A5-3C1FFC102CED"/>
+</associations>
+</Column>
+<Column name="Adresa_postanski_broj" id="DF502428-5180-ACF7-D96B-4FD9C3E0A592">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>B630EA59-15A0-2107-C9AE-E9160D94BA78</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2F780F84-069A-219B-C974-29C8CC1E25F5" referredColumn="AA0DC119-FA70-C129-4FD7-1E77CEF5B83F"/>
+</associations>
+</Column>
+<Column name="Adresa_drzava" id="6D8BE176-9BDC-3689-FA94-C8E078610901">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>961DE221-2F5F-70ED-DFD2-0977A9F3B63F</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2F780F84-069A-219B-C974-29C8CC1E25F5" referredColumn="34665F23-0933-5929-AA66-22BB8538E9D9"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EEC346B3-D1BE-F21B-9EAF-6CF10859B63A" name="Porudzbina_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>9CCF65F2-C1D7-AD82-396F-25EE18AECE3E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8137D84B-DA36-8D29-13B9-4A97DEAE202E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8CDE6E5F-A0D8-37DE-613F-B362503A8761" name="Porudzbina_Adresa_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>65F9315A-D9C3-A692-7B5A-E35A967B32B9</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2DF01D3F-2B16-11E6-354F-187A3B774E11"/>
+<colUsage columnID="5F3E74FC-07B9-FB44-3D0C-DB4444903C07"/>
+<colUsage columnID="DF502428-5180-ACF7-D96B-4FD9C3E0A592"/>
+<colUsage columnID="6D8BE176-9BDC-3689-FA94-C8E078610901"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="73CB1F43-5A21-B471-F1E0-26AAFFBE7AD3" name="Porudzbina_Kupac_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>B1F3F85E-6D74-A364-6740-032D7714A2B7</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="70582635-A4DB-D4DA-CCB9-C016B9EDACA7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

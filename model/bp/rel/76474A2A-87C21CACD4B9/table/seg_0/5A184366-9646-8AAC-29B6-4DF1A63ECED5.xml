@@ -1,0 +1,130 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5A184366-9646-8AAC-29B6-4DF1A63ECED5" name="Artikal">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>1DAA14DD-9DA1-8953-CE9C-F660B853EAAE</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cena_dobavljanja" id="82D19558-89F8-1F99-746D-E2E21EAB6946">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>A71C5616-B3F4-1DF7-50B3-A481D067D0BB</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="datum_nabavke" id="972ADB67-ED70-2198-A513-FE1DA5B86320">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>A6CC0919-960E-05AB-27E8-C3F6D1FCEADA</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="serijski_broj" id="C2A293ED-6192-68C9-30BD-0D055BBFA2AF">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>A0FEAED2-62EF-DEFD-A97E-209EBFECFC61</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Proizvod_id_proizvoda" id="7F0E46ED-A877-D913-0238-0F7D0813E77A">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>AAFFE41C-0E80-2F9C-DAF5-D584FE93D931</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="171FC224-4A15-35A8-3305-9F61139F4A84" referredColumn="A1FD5FB8-B254-4E34-45EA-D8E17A654E7B"/>
+</associations>
+</Column>
+<Column name="status_dostupnosti" id="11C6004E-0F52-356D-A00E-D275576BF7F4">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>5D3F539F-3A32-74EE-97B8-1BF8AB583219</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<listOfValues>
+<valueDef value="dostupan" description=""/>
+<valueDef value="prodat" description=""/>
+<valueDef value="rezervisan" description=""/>
+</listOfValues>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Dobavljac_id_dobavljaca" id="62DE668A-7A91-A5BF-CEAC-A75BF9142485">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>EAA03DE9-09AE-F34A-99E3-E3366030DD7A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2B2BBA9B-459E-B308-E8B6-90DDB97E6686" referredColumn="9A1BBD97-2572-FC99-B0D8-9783FBA8F986"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1791DBFA-A0B0-F213-898B-DC037AC1D4C3" name="Artikal_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>49533EF6-B56C-C756-16E6-804BFA48D68B</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C2A293ED-6192-68C9-30BD-0D055BBFA2AF"/>
+<colUsage columnID="7F0E46ED-A877-D913-0238-0F7D0813E77A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1C907F42-2474-EA4F-0950-D42F60039999" name="Artikal_Proizvod_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>A7AFF064-4D00-BCA0-F87A-D3784828B06D</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7F0E46ED-A877-D913-0238-0F7D0813E77A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1EE7D83E-9C62-14D4-EA64-E4D0AA2ABFAD" name="Artikal_Dobavljac_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>DCF46E45-8793-B2D1-1D9D-852FF5DD27E6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="62DE668A-7A91-A5BF-CEAC-A75BF9142485"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,123 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="AC26DC39-55BF-AC87-851D-28155CC5EB69" name="Cenovnik Dostave">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>DA3518A8-0071-322A-19FF-337CA4FDF3D6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>cendo</shortName>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="pib" id="34E85790-536E-F727-BAFC-6F80799C74ED">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:18:33 UTC</createdTime>
+<generatorID>E5BA8E20-677A-429F-FB70-1D2096088B52</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<referedAttribute>D60E1CFD-3254-E049-CCDC-36F0D1064122</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="destinacija" id="0C419BC7-B8DA-6BE5-DCBF-F5645E934444">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>66E6FBB5-6DEF-2B86-2E03-C37A9E983A56</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>64,,</ownDataTypeParameters>
+<preferredAbbreviation>dst</preferredAbbreviation>
+</Attribute>
+<Attribute name="datum_pocetka_vazenja" id="EB4BA25A-7203-1C7E-E697-0B1E9448261D">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>3C0B4961-9D5B-3613-6C3B-8C768452828D</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<preferredAbbreviation>datpva</preferredAbbreviation>
+</Attribute>
+<Attribute name="datum_kraja_vazenja" id="FD69E750-2EC3-7DC6-46BD-711D5D56FDE7">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>174819A5-0650-691F-7A3A-5A8A8B9F8A7E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cena_dostave" id="5F8E9782-E7A7-EC27-17F1-8A5FA3174AE6">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>4CB379B4-1F83-A901-37C2-6AF5D087F636</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="maks_tezina" id="58685C3E-193A-392E-EA41-460AECE2FE64">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>E01504A0-25BB-891A-9BEE-72E39357DC2E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D64F564C-9DC2-4395-58F9-0D0A0FE64B9A" name="CenovnikD PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>E0FBC3C6-8957-D485-8062-5E7E661177D0</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<synonym>cendospk</synonym>
+<newElementsIDs>EB4BA25A-7203-1C7E-E697-0B1E9448261D,0C419BC7-B8DA-6BE5-DCBF-F5645E934444,E5BA8E20-677A-429F-FB70-1D2096088B52</newElementsIDs>
+<usedAttributes>
+<attributeRef>EB4BA25A-7203-1C7E-E697-0B1E9448261D</attributeRef>
+<attributeRef>0C419BC7-B8DA-6BE5-DCBF-F5645E934444</attributeRef>
+<attributeRef>34E85790-536E-F727-BAFC-6F80799C74ED</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

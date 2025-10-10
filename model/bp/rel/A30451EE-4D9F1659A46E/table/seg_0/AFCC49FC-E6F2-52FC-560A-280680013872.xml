@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AFCC49FC-E6F2-52FC-560A-280680013872" name="Kupac">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>FA93448C-C8CC-8751-7C52-5C8C3F09F600</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="email" id="D887020E-E02C-AEDC-2990-C3A4E1E015B6">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>335F1095-771F-C465-97BB-D0CE4D612DA2</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1C45AF87-D2F9-4492-B310-800D12DC9BF6" referredColumn="2D3025C1-7059-D40F-5436-0B3EB5651EEA"/>
+</associations>
+</Column>
+<Column name="datum_registracije" id="FDE5ECC3-11A4-3AEB-C879-663264A68A46">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>40AE57FE-D751-52EB-4FAA-2C2E37F65720</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>CURRENT_DATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="074CA4DA-E67A-9D10-C7D8-597F8C6BF919" name="Kupac_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>54445954-DF55-F006-C515-47F63127A42E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D887020E-E02C-AEDC-2990-C3A4E1E015B6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6F061F14-6918-96DD-BB16-288B3FEC9155" name="Kupac_Korisnik_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>95A47728-6580-0F5D-0131-F61C59DA5EA5</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D887020E-E02C-AEDC-2990-C3A4E1E015B6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

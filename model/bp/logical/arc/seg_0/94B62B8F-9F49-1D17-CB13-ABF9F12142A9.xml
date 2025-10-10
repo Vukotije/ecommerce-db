@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="94B62B8F-9F49-1D17-CB13-ABF9F12142A9" name="Arc_2">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:18:48 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<entity>269A3959-87B0-F95E-DB90-DA62DF5693BF</entity>
+<relations>
+<relationID>4ECDE2BC-FFBB-2741-9A11-E8FC4CDA939A</relationID>
+<relationID>F6CD3FB6-CFF1-0C1F-3685-64303515F5B6</relationID>
+</relations>
+</Arc>

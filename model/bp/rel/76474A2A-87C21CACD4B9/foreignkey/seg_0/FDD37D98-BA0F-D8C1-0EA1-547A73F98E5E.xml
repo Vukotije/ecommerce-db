@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="FDD37D98-BA0F-D8C1-0EA1-547A73F98E5E" containerWithKeyObject="78A195D1-C80F-62D2-874C-196DEA781DA5" localFKIndex="09D6AFA6-51CE-ADAC-4E30-878B2C9CC2FD" name="Recenzija_Kupac_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>3019DB15-A421-738F-E77D-3BD45DE9B3F5</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<referredTableLongName>Kupac</referredTableLongName>
+<deleteRule>CASCADE</deleteRule>
+<referredTableID>626924E6-332D-E470-73F3-D0C7E48CE425</referredTableID>
+<keyObject>BC54BE27-4FB7-9D14-4A51-5B263D1FCC26</keyObject>
+<referredKeyID>BC54BE27-4FB7-9D14-4A51-5B263D1FCC26</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>email</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

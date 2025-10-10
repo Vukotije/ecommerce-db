@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="8A36EB3E-F271-6447-95AF-4C16722A22AA" containerWithKeyObject="ADA803E5-8DB7-15BC-EA64-5633A1D97B04" localFKIndex="A70E8131-7A99-686A-99F5-B531889748A0" name="Refundacija_Administrator_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>0332020B-362E-54BF-DA70-FAF5C71274D4</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<referredTableLongName>Administrator</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3D7F4888-3C7B-7E49-FA6D-A4EC201772DB</referredTableID>
+<keyObject>9ACBC44E-A97C-3112-F45C-DCCD2E4860CA</keyObject>
+<referredKeyID>9ACBC44E-A97C-3112-F45C-DCCD2E4860CA</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>email</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

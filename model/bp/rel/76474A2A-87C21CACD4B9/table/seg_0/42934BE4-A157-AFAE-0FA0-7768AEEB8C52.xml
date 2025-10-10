@@ -1,0 +1,93 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="42934BE4-A157-AFAE-0FA0-7768AEEB8C52" name="Placanje">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>BE62492F-8677-3DA0-AFDA-04A7278A0FDF</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>plc</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="datum_izvrsavanja" id="9BB39E8E-E406-5A25-CAEB-1CC7F0FC80EE">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>3BE46CB7-7F06-ED00-0C7F-EDB479797BED</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Porudzbina_idpor" id="38C76DE6-44C9-2A37-E602-F9DD68BAF690">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>7B19FB35-F06F-02C7-A9F7-413FBE7CAAE7</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="02622294-4A8C-9627-E1FA-3FA8D1EBD5C5" referredColumn="BC4C23EF-B604-96BC-3428-66C749D3F604"/>
+</associations>
+</Column>
+<Column name="referentni_broj" id="BD75BFDB-7AF4-E195-461F-9F634F5437E8">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>A4F2BCE1-CA59-16B0-FECD-CA141FDAFE45</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status" id="BAA969E0-A588-1237-990F-6D8B561ECFE9">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>607BE6CE-1D1E-EBBC-8899-527035B6630C</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<listOfValues>
+<valueDef value="neuspešno" description=""/>
+<valueDef value="refundirano" description=""/>
+<valueDef value="uspešno" description=""/>
+<valueDef value="čeka se" description=""/>
+</listOfValues>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9400F3B6-7955-B7E8-D470-278D7E1DE4CC" name="Placanje_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>85249E32-1787-D4FD-0EEC-E5BDE43A66D6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="38C76DE6-44C9-2A37-E602-F9DD68BAF690"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="268CEBAB-D2EB-A3D7-3BA0-EC77AE8C7E1A" name="Placanje_Porudzbina_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>1B84DBCF-ADE1-314F-F896-18DFD050E412</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="38C76DE6-44C9-2A37-E602-F9DD68BAF690"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

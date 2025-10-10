@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A9AE240B-986F-6E07-2C6B-89E8866D6A6A" name="Placanje_Pouzecem">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>2323F804-D3F8-C920-1E71-9821820CB94A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>plapoz</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="doprinos_unicefu" id="95CB4770-8F25-5CDF-00A4-C4ABB57EDB36">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>8D638E4A-7529-F03A-D2A0-3A38D2639929</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Placanje_Porudzbina_idpor" id="3F6811E3-A06E-8169-7FD2-9CD7BC59CDF2">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>C2A8752E-0C11-BE41-72FE-F02DF7C51864</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AA2002E3-04A7-5290-87A8-0BBF01551CA8" referredColumn="38C76DE6-44C9-2A37-E602-F9DD68BAF690"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6B7872AB-CBE3-E7F3-6367-BD53E6B525FB" name="Placanje_Pouzecem__IDX">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>5D91BDF9-3B49-E057-EE0D-CF4F22FC7BC7</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="3F6811E3-A06E-8169-7FD2-9CD7BC59CDF2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B63BD749-D550-2492-A70B-79F206EB61FE" name="Placanje_Pouzecem_Placanje_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>5D91BDF9-3B49-E057-EE0D-CF4F22FC7BC7</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3F6811E3-A06E-8169-7FD2-9CD7BC59CDF2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

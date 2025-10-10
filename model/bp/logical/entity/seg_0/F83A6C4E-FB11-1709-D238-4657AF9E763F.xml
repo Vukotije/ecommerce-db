@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F83A6C4E-FB11-1709-D238-4657AF9E763F" name="Popust">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>EF286A11-53FD-B265-D54B-417ADCE64283</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>ppst</shortName>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="datum_isteka" id="520D73F2-3833-93D7-4FE4-E57B19DBA212">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>9A744A80-9B4A-70F2-2A09-28988C32B2F6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tip_popusta" id="D55153AE-D61D-9778-DB26-981D49F67C5E">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>BD454875-8E48-B370-17DE-0738D1084A95</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<listOfValues>
+<valueDef value="besplatna dostava" description=""/>
+<valueDef value="fiksni iznos" description=""/>
+<valueDef value="procentualni" description=""/>
+</listOfValues>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="vrednost" id="3F554199-A564-EF36-0E06-3017FBB33CEE">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>059BE80D-3178-58DC-0893-EFF2E96835F6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="9A010E44-0FB4-B4AE-E933-313A20767F33" name="Popust PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>2DCACE46-6233-C73E-B66B-46F817E89B5C</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>520D73F2-3833-93D7-4FE4-E57B19DBA212</attributeRef>
+<attributeRef>3F554199-A564-EF36-0E06-3017FBB33CEE</attributeRef>
+<attributeRef>D55153AE-D61D-9778-DB26-981D49F67C5E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D7C30634-D592-9E3E-5519-C56DA9953D26" name="Placanje_Karticom">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>8C6F40BB-825C-471F-C52B-E7C0033D383A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>plakar</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="brjrc" id="2623001F-9C9D-9F4C-1867-F2581247B890">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>1CF1C78C-752A-CAAE-D939-DF545D410E83</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="banka" id="028730B4-3545-CFDC-9F38-5E225A463099">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>9079982D-ABB1-B51E-995B-88EE7C55A4E5</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Placanje_Porudzbina_idpor" id="37E3DF42-E9C8-0C8D-F482-A4C1DE097C4B">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>2B632CE3-0E5F-B5CC-946E-F1A9F3051B07</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8D03D016-F0D7-B48C-1070-635359C5B75E" referredColumn="38C76DE6-44C9-2A37-E602-F9DD68BAF690"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="55024472-7A03-0F2F-2CE7-14FF7C82E578" name="Placanje_Karticom__IDX">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>E041AC84-794D-8763-AFF7-CDD8D2D677A1</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="37E3DF42-E9C8-0C8D-F482-A4C1DE097C4B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6DA077DB-EDC5-2FA5-2C62-1804886E8B02" name="Placanje_Karticom_Placanje_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>E041AC84-794D-8763-AFF7-CDD8D2D677A1</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="37E3DF42-E9C8-0C8D-F482-A4C1DE097C4B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="prdzbdstv" directorySegmentName="seg_0" id="92B7776F-F244-4251-FF21-82E34CA20051">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>1B31F8A7-A829-6653-011F-8236089E6357</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<sourcePk>9CCF65F2-C1D7-AD82-396F-25EE18AECE3E</sourcePk>
+<dominantRole>CEBA97B5-943A-1294-5CC5-E4A2710D588E</dominantRole>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>CEBA97B5-943A-1294-5CC5-E4A2710D588E</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>EA6C65C6-AEB0-BD03-C057-1C3203B09F20</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

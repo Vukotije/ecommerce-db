@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="163BE9F3-B70A-416F-2981-44F2536C126C" containerWithKeyObject="5EA32285-2C47-1C4F-43C3-AED924023EA6" localFKIndex="FD943121-8086-2438-85C4-BF43F39CE380" name="Proizvod_Garancija_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>3316C0C7-BFEC-EA3F-BD0A-601C4051CF27</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<referredTableLongName>Garancija</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>31CAFDB9-E323-1813-4240-7806422F2028</referredTableID>
+<keyObject>4628B330-0279-E19F-86E2-3503D61E87D7</keyObject>
+<referredKeyID>4628B330-0279-E19F-86E2-3503D61E87D7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_garancije</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

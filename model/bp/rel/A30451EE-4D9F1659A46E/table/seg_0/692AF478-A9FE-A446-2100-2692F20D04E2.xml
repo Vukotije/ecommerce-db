@@ -1,0 +1,178 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="692AF478-A9FE-A446-2100-2692F20D04E2" name="Recenzija">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>F30B1F83-BEB3-EB5E-EABE-AE3CAB07562C</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>rcnz</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Proizvod_id_proizvoda" id="653438BF-BEEB-F135-44B3-D1801A2E151E">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>2B2F5141-1C1D-4224-6D9D-48E6ED972A92</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FF2E72C1-D041-A141-5B92-9EC1E2379987" referredColumn="325D4AC3-8F4D-1B81-959F-2694CB3987C9"/>
+</associations>
+</Column>
+<Column name="Kupac_email" id="85F37536-3131-1C1F-4DA4-79F7DD8646BB">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>0065C652-204C-CE00-F85B-10028AE02D35</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3A1B7FEB-E3F7-67AF-66FF-E9655373FE4C" referredColumn="D887020E-E02C-AEDC-2990-C3A4E1E015B6"/>
+</associations>
+</Column>
+<Column name="datum_objavljivanja" id="718BFC72-0F8E-1AB5-F071-D018F6E6D903">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>8484F96E-4E67-2AC3-0EDD-F82CFED20D6D</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ocena" id="C4FB86AD-F48C-4A2F-72B4-BDC3A080158B">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>D0E0A46F-8E72-DAD0-82A3-47E4A2A4A204</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<listOfRanges>
+<rangeDef class="oracle.dbtools.crest.model.design.constraint.AVT">
+<beginValue>1</beginValue>
+<endValue>5</endValue>
+</rangeDef>
+</listOfRanges>
+</Column>
+<Column name="tekstualni_komentar" id="5B1E5038-7F14-33E6-6826-25AD42B00187">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>200AEAF3-3865-4410-E08A-2B41C2B42611</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>128</dataTypeSize>
+<ownDataTypeParameters>128,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Stavka_Porudzbine_id_por" id="222C1589-C69B-1C15-26FF-3F668E7E7679">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>084D4F4F-181E-C24B-F5F2-0FEE435BD13C</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D0BDC16F-BC7B-D15C-B899-20024A187895" referredColumn="1A064E18-F335-A16A-ACB7-D771F7D92FF8"/>
+</associations>
+</Column>
+<Column name="rdbstv" id="EE43838D-023D-A42F-4C9C-080F895D895A">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>E18DA837-3B36-FBD5-83D4-669064188FF3</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D0BDC16F-BC7B-D15C-B899-20024A187895" referredColumn="C02D95C6-1404-3B63-6C85-A8720828DAC4"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1DEF8684-F787-C914-602B-20BC9A07D2D8" name="Recenzija_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>352B23C5-6846-6275-C545-A986AA1F8D8E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="653438BF-BEEB-F135-44B3-D1801A2E151E"/>
+<colUsage columnID="85F37536-3131-1C1F-4DA4-79F7DD8646BB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="68C0BDBB-43FD-3561-DBBD-5E587721B8F3" name="Recenzija__IDX">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>C777395B-A08B-3C7B-E5B2-A5355BCDA8B2</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="222C1589-C69B-1C15-26FF-3F668E7E7679"/>
+<colUsage columnID="EE43838D-023D-A42F-4C9C-080F895D895A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BAB49842-B551-5B1E-89BD-EA21B5966480" name="Recenzija_Kupac_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>3019DB15-A421-738F-E77D-3BD45DE9B3F5</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="85F37536-3131-1C1F-4DA4-79F7DD8646BB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="26184956-6CE4-56B5-C601-396B688491BA" name="Recenzija_Proizvod_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>9359BB35-2289-CDD8-5CEA-37257B1B4E32</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="653438BF-BEEB-F135-44B3-D1801A2E151E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9BF31B7A-9047-B048-DA6E-C8AB2F16C53D" name="Recenzija_Stavka_Porudzbine_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>C777395B-A08B-3C7B-E5B2-A5355BCDA8B2</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="222C1589-C69B-1C15-26FF-3F668E7E7679"/>
+<colUsage columnID="EE43838D-023D-A42F-4C9C-080F895D895A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

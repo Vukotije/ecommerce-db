@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="dbvljcf" directorySegmentName="seg_0" id="4ECDE2BC-FFBB-2741-9A11-E8FC4CDA939A">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:17:02 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<sourcePk>0DF040D2-A449-A18B-810F-5669112740A4</sourcePk>
+<targetPk>37178645-2A2A-CCE9-E719-F5366E8B866C</targetPk>
+<arc>94B62B8F-9F49-1D17-CB13-ABF9F12142A9</arc>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>72A6FF1E-B708-A703-A614-0BB1E58826D8</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>269A3959-87B0-F95E-DB90-DA62DF5693BF</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

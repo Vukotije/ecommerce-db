@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A88FE0A6-FB48-EE80-2DD0-F600FBE329A5" name="Cenovnik_Proizvoda">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>38C2A612-D300-A1E4-B66A-89AB54F1DFAF</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>cenpro</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Cena" id="DF25D803-8657-CB9B-3827-8D1F1524289B">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>AD8EEFB4-6AEF-0023-A176-07985CE8ECE6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="datum_kraja_vazenja" id="B1F4AE29-3C7F-1E17-1102-7E65D7BE66EC">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>F571D636-5757-FAB7-2A1B-CD27B5455ADB</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="datpvaz" id="861B7240-D1DB-4757-F95B-D54212653D48">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>61477148-A02C-4E73-8925-BD0BC0A6EA08</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Proizvod_id_proizvoda" id="68A15BDA-A0BB-A301-BC32-D4B40467B17F">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>EB6CAD32-208D-BADE-8B8E-5A8A3619ED2F</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="49137824-93F1-5C23-08C8-85F1FA98DA96" referredColumn="A1FD5FB8-B254-4E34-45EA-D8E17A654E7B"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B9284F42-0E09-5617-4057-C5EB2B62A3DF" name="Cenovnik_Proizvoda_datpvaz_idpro_UN">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>A8C6E9E8-892D-55A4-DFB5-9306395A1D7C</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="861B7240-D1DB-4757-F95B-D54212653D48"/>
+<colUsage columnID="68A15BDA-A0BB-A301-BC32-D4B40467B17F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="27DE6886-7B96-3788-C101-C47F08391F3C" name="Cenovnik_Proizvoda_Proizvod_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>AB06FADA-6A11-7880-C0D4-E2DA209A77DB</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="68A15BDA-A0BB-A301-BC32-D4B40467B17F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,110 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1022B45D-9A1A-C6ED-3146-4143C53B81E0" name="Stavka Porudzbine">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>390EC904-1FD6-8431-5CEA-6173F857CFAD</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>stvpor</shortName>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_porudzbine" id="5CEE2781-FC1A-2017-5B2B-60AC2596E291">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>5D3F208D-5E65-D6FF-4435-595DE2F45E3A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<referedAttribute>41D17606-C5F0-1DD1-CC7F-EF4E969C7A5A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<preferredAbbreviation>id_por</preferredAbbreviation>
+</Attribute>
+<Attribute name="redni_broj_stavke" id="1533A4DD-87A9-439F-6426-A3166C38B50E">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>77C877DC-E91F-EEB1-321A-E2C6F63B6634</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<synonym>rbstvk</synonym>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<preferredAbbreviation>rbstvk</preferredAbbreviation>
+</Attribute>
+<Attribute name="prodajna_cena" id="899BF56A-B9E0-762E-8C70-CEC1AFFBDEB4">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>2AAAD236-7B1C-BE12-D309-124611C11A99</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="serijski_broj" id="AEE37C29-1987-867F-4662-3112B891A89D">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 11:55:17 UTC</createdTime>
+<generatorID>0B69DABA-9DCC-7C9D-F73A-597CE6A74099</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<referedAttribute>A0FEAED2-62EF-DEFD-A97E-209EBFECFC61</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_proizvoda" id="EBA3A084-081F-B7BF-AA1E-F0EE1B58C7B5">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:03:19 UTC</createdTime>
+<generatorID>0B69DABA-9DCC-7C9D-F73A-597CE6A74099</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<referedAttribute>C6D627F3-C392-2FDB-A140-1A0F58836EB3</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E81BB411-4B09-FA91-362E-50D169D03AC0" name="Stavka Porudzbine PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>3AA5CA5F-AC47-FA99-68C3-C9281153E84A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<synonym>stvporpk</synonym>
+<newElementsIDs>5D3F208D-5E65-D6FF-4435-595DE2F45E3A,1533A4DD-87A9-439F-6426-A3166C38B50E</newElementsIDs>
+<usedAttributes>
+<attributeRef>5CEE2781-FC1A-2017-5B2B-60AC2596E291</attributeRef>
+<attributeRef>1533A4DD-87A9-439F-6426-A3166C38B50E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

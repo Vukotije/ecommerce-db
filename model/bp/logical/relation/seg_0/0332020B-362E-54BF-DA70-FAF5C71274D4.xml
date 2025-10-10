@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="potvrdio" directorySegmentName="seg_0" id="0332020B-362E-54BF-DA70-FAF5C71274D4">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 11:57:02 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<sourcePk>54445954-DF55-F006-C515-47F63127A42E</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>75863BAD-465F-2744-ED3A-D4D9B5290889</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>81D4D9D7-4759-3BC9-8255-59A10650EAC0</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

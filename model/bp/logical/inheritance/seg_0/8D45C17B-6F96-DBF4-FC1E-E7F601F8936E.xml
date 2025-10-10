@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="Hierarchy_1" directorySegmentName="seg_0" id="8D45C17B-6F96-DBF4-FC1E-E7F601F8936E">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:48:47 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="0FB8CD8A-95C9-8C95-08F9-66D48A87F52C" value="true"/>
+<item key="110CE6A7-817F-8C89-448C-7C88A94A66F2" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>C6EE4E16-DF4B-939F-1B59-C308DCD5ACDF</sourceEntity>
+<targetEntity>75863BAD-465F-2744-ED3A-D4D9B5290889</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

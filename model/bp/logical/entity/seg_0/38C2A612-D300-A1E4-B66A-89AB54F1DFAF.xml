@@ -1,0 +1,93 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="38C2A612-D300-A1E4-B66A-89AB54F1DFAF" name="Cenovnik Proizvoda">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>1AE5540E-8B46-C719-ECC2-77DA29C980A7</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>cenpro</shortName>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_proizvoda" id="2673EE60-1720-380E-8B52-A78C6952DDC6">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:03:19 UTC</createdTime>
+<generatorID>AB06FADA-6A11-7880-C0D4-E2DA209A77DB</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<referedAttribute>1B868A71-6F96-3C7E-2193-4D0BBB26BBEC</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="datum_pocetka_vazenja" id="61477148-A02C-4E73-8925-BD0BC0A6EA08">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>6113DA74-42CB-3A25-45CC-E1E25569B7DE</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<preferredAbbreviation>datpvaz</preferredAbbreviation>
+</Attribute>
+<Attribute name="datum_kraja_vazenja" id="F571D636-5757-FAB7-2A1B-CD27B5455ADB">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>263603D0-BD0F-235D-B6D4-017582D1A71E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Cena" id="AD8EEFB4-6AEF-0023-A176-07985CE8ECE6">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>F84BF3F3-9FE9-DC5A-7708-9633B8EC898B</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A8C6E9E8-892D-55A4-DFB5-9306395A1D7C" name="Key_1">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 15:37:03 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<synonym>cenporpk</synonym>
+<newElementsIDs>61477148-A02C-4E73-8925-BD0BC0A6EA08,AB06FADA-6A11-7880-C0D4-E2DA209A77DB</newElementsIDs>
+<usedAttributes>
+<attributeRef>61477148-A02C-4E73-8925-BD0BC0A6EA08</attributeRef>
+<attributeRef>2673EE60-1720-380E-8B52-A78C6952DDC6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

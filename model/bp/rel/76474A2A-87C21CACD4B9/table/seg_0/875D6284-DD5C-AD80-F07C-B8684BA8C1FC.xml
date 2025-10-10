@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="875D6284-DD5C-AD80-F07C-B8684BA8C1FC" name="kupac_ima_adresu">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Kupac_email" id="15888117-3160-30D1-FFB0-D8036B49E1C8">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="00626420-F31A-81DA-9B5C-60915CF88748" referredColumn="4D750C50-97D2-9EFC-8D2A-EB71667F5564"/>
+</associations>
+</Column>
+<Column name="Adresa_idadr" id="447A260F-F564-1838-7E1D-334BE711B84C">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6D20FA35-70CC-C622-AAE5-1A60591289B1" referredColumn="03ECCA31-48A5-F703-7EE2-2D359CFE55FF"/>
+</associations>
+</Column>
+<Column name="je_glavna" id="F523C338-573E-F743-3B0B-6068A0E8ADBB">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>11FEAE39-6697-0BA2-AE47-320B0A291467</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isRelationshipColumn>true</isRelationshipColumn>
+<isDependOnFK_AsMandatory>true</isDependOnFK_AsMandatory>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EFB305E9-11D5-141E-205E-53DDCF336A98" name="kupac_ima_adresu_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="15888117-3160-30D1-FFB0-D8036B49E1C8"/>
+<colUsage columnID="447A260F-F564-1838-7E1D-334BE711B84C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2CD178FF-28FE-A111-DE87-E042AFCFD5E5" name="kupac_ima_adresu_Kupac_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>1F7B2B19-E259-6B95-11C1-E320AC93874A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="15888117-3160-30D1-FFB0-D8036B49E1C8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2E53BF10-454D-82F8-EC58-0C418BED337C" name="kupac_ima_adresu_Adresa_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>1F7B2B19-E259-6B95-11C1-E320AC93874A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="447A260F-F564-1838-7E1D-334BE711B84C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

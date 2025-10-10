@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="nalazi_se" directorySegmentName="seg_0" id="22BC9825-6CBB-D690-EC06-77E3C2382FF9">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:23:17 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<sourcePk>0DF040D2-A449-A18B-810F-5669112740A4</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>72A6FF1E-B708-A703-A614-0BB1E58826D8</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>51476FB0-642F-28B3-C1E4-86A8126201E3</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

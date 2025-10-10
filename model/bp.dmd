@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="bp"
+    id="FEE21AA5-1D92-C428-42AB-3525B8049474" version="3.5">
+    <createdBy>vukan</createdBy>
+    <createdTime>2025-10-12 07:40:45 UTC</createdTime>
+    <ownerDesignName>bp</ownerDesignName>
+    <capitalNames>false</capitalNames>
+    <designId>FEE21AA5-1D92-C428-42AB-3525B8049474</designId>
+    <usedDesignStorageDescriptors>
+        <designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc"
+            id="35CA90AC-B353-9427-F462-704E802303C8">
+            <designStoragePath>C:\ecommerce_logical_model (1)</designStoragePath>
+        </designDescr>
+    </usedDesignStorageDescriptors>
+</OSDM_Design>

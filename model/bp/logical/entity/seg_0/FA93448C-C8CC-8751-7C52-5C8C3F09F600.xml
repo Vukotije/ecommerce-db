@@ -1,0 +1,37 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="FA93448C-C8CC-8751-7C52-5C8C3F09F600" name="Kupac">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>23CF7ADA-E891-D092-6A4D-50AA5B3EA30F</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="0FB8CD8A-95C9-8C95-08F9-66D48A87F52C" value="true"/>
+<item key="110CE6A7-817F-8C89-448C-7C88A94A66F2" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>C6EE4E16-DF4B-939F-1B59-C308DCD5ACDF</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="datum_registracije" id="40AE57FE-D751-52EB-4FAA-2C2E37F65720">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>364F3F54-0BCE-2739-D00C-29B7FB3F17C5</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="0FB8CD8A-95C9-8C95-08F9-66D48A87F52C" value="true"/>
+<item key="110CE6A7-817F-8C89-448C-7C88A94A66F2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>CURRENT_DATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

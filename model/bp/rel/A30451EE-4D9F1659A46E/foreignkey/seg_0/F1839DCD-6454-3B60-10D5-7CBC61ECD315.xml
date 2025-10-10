@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F1839DCD-6454-3B60-10D5-7CBC61ECD315" containerWithKeyObject="2354D06C-FC78-4A21-6087-7BFC1FA32F7A" localFKIndex="5BF04F64-32E7-7692-3309-43BEBF9DF608" name="Adresa_Dobavljac_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>22BC9825-6CBB-D690-EC06-77E3C2382FF9</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<referredTableLongName>Dobavljac</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B04EB044-09BF-AEBC-11DA-6AA4CBA30B51</referredTableID>
+<keyObject>9962F882-D6E7-DF0B-D447-D025F4285E58</keyObject>
+<referredKeyID>9962F882-D6E7-DF0B-D447-D025F4285E58</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Firma_pib</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

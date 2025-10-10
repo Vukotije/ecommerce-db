@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="61CBC652-F7E9-F7EE-1488-C1ADE5C8D11D" containerWithKeyObject="7180DE44-70A4-E41C-38F8-AC138C66378A" localFKIndex="83465C18-DA8F-069A-8579-960BD66BE82C" name="primenjuje_popust_Popust_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>9EE3F790-56FB-E936-7A0F-8D7BE03B7015</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<referredTableLongName>Popust</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5F6E8D00-C285-AA39-1419-60B9DE763AE3</referredTableID>
+<keyObject>59C15F1F-2508-993D-6CB9-2FDE1F203931</keyObject>
+<referredKeyID>59C15F1F-2508-993D-6CB9-2FDE1F203931</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>datum_isteka,vrednost,tip_popusta</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

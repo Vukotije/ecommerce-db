@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="27DDDCCF-8873-FAD4-C8A3-AA8EF05B4FBE" name="FKArc_1">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<mandatory>true</mandatory>
+<reverseArc>true</reverseArc>
+<table>84DD2496-7DB7-F5DB-6A70-A233D7661077</table>
+<fkeys>
+<fkeyID>7BD9DC6C-30D4-D05B-B859-3CFAE634658E</fkeyID>
+<fkeyID>6392B635-8293-3339-85B0-3CA15E060C60</fkeyID>
+</fkeys>
+</FKArc>

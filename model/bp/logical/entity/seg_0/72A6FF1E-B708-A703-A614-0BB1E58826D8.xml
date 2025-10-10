@@ -1,0 +1,60 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="72A6FF1E-B708-A703-A614-0BB1E58826D8" name="Dobavljac">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>3A631312-5450-5C67-2488-D78B1CA79A8D</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="pib" id="394BC13B-94D8-1E6D-4673-AFCD50999E21">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:17:22 UTC</createdTime>
+<generatorID>4ECDE2BC-FFBB-2741-9A11-E8FC4CDA939A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<referedAttribute>0C85C904-37FB-A7C4-9AD8-02E350DD9366</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ocena_kvaliteta" id="9649EE93-939A-7621-E7CB-239DD1C261EF">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:19:18 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rok_isporuke" id="9026701A-617D-EDB8-3C51-BC4BF2D68395">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:19:28 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0DF040D2-A449-A18B-810F-5669112740A4" name="Dobavljac PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>8076B179-178B-C0C8-812E-CFF61C6A5441</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<newElementsIDs>394BC13B-94D8-1E6D-4673-AFCD50999E21</newElementsIDs>
+<usedAttributes>
+<attributeRef>394BC13B-94D8-1E6D-4673-AFCD50999E21</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

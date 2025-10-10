@@ -1,0 +1,121 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7180DE44-70A4-E41C-38F8-AC138C66378A" name="prdzbppst">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Popust_datum_isteka" id="FAF12F1D-7B25-CB0C-EE95-3C419ADB110D">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="61CBC652-F7E9-F7EE-1488-C1ADE5C8D11D" referredColumn="C6FAA17C-2BE1-594E-23FE-B5C7A84D6F15"/>
+</associations>
+</Column>
+<Column name="Popust_vrednost" id="896D60CE-97AB-F183-A262-1B367C3E5A4B">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="61CBC652-F7E9-F7EE-1488-C1ADE5C8D11D" referredColumn="572AA8CB-8EE0-04A8-B4AF-4AEB6DCD9338"/>
+</associations>
+</Column>
+<Column name="Popust_tip_popusta" id="9BE08283-91CC-46A7-3825-8E8391CD6218">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="61CBC652-F7E9-F7EE-1488-C1ADE5C8D11D" referredColumn="06CA75A9-4FC6-E28D-D65B-22C7A980B440"/>
+</associations>
+</Column>
+<Column name="Porudzbina_idpor" id="E4CC47F7-87C5-DA1B-133B-2E09987FA344">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="03DA131E-10B5-85B6-8CF5-49FB7467AF7B" referredColumn="8137D84B-DA36-8D29-13B9-4A97DEAE202E"/>
+</associations>
+</Column>
+<Column name="datum_primene_popusta" id="8AF6035D-9A67-1F93-F8C6-AFB9A40E2AE8">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>8D23BB1D-D086-469D-12C7-7BAE6820080A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isRelationshipColumn>true</isRelationshipColumn>
+<isDependOnFK_AsMandatory>true</isDependOnFK_AsMandatory>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="12D8D4FA-98A1-8482-BD84-E727BD7BD7BD" name="primenjuje_popust_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FAF12F1D-7B25-CB0C-EE95-3C419ADB110D"/>
+<colUsage columnID="896D60CE-97AB-F183-A262-1B367C3E5A4B"/>
+<colUsage columnID="9BE08283-91CC-46A7-3825-8E8391CD6218"/>
+<colUsage columnID="E4CC47F7-87C5-DA1B-133B-2E09987FA344"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="83465C18-DA8F-069A-8579-960BD66BE82C" name="primenjuje_popust_Popust_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>9EE3F790-56FB-E936-7A0F-8D7BE03B7015</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FAF12F1D-7B25-CB0C-EE95-3C419ADB110D"/>
+<colUsage columnID="896D60CE-97AB-F183-A262-1B367C3E5A4B"/>
+<colUsage columnID="9BE08283-91CC-46A7-3825-8E8391CD6218"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="55AEAB52-C4E5-4598-E0EA-BCABD1D25EC7" name="primenjuje_popust_Porudzbina_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>9EE3F790-56FB-E936-7A0F-8D7BE03B7015</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E4CC47F7-87C5-DA1B-133B-2E09987FA344"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

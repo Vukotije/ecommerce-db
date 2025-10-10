@@ -1,0 +1,115 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="97164720-0D95-4F57-DF91-BA341230FC78" name="Dostava">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>EA6C65C6-AEB0-BD03-C057-1C3203B09F20</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>dstv</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Porudzbina_idpor" id="AF2C03F9-43F1-2385-A1F8-7F4CF472C7C9">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>B026BE13-2DF7-A91C-884E-EB4067415EC4</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6AD06229-5A19-7873-933C-9BF93E9D4038" referredColumn="8137D84B-DA36-8D29-13B9-4A97DEAE202E"/>
+</associations>
+</Column>
+<Column name="datum_isporuke" id="60243EF6-1D35-2ED9-F197-848DEA1ACB40">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>6A8B1E3A-29D5-1A56-725B-413C2D9925BA</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="datum_slanja" id="0B677738-FE30-148C-9BDE-8D989AC216E6">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>7F27C255-C389-4013-9BE7-1CA142B6F7A8</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status_pracenja" id="0944D1E0-80DF-97FB-C44A-CAA392A1D206">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>258B1F1C-C21D-F0F0-92EE-2FDDCD70F38A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kurirska_Sluzba_Firma_pib" id="2F407114-388A-B18F-EA9B-0F6F22EF7B35">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>08E2B7EB-15A9-7152-65A1-70976513F6B5</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="91E2D7C6-A29C-2723-4701-D41DEB0ECDFC" referredColumn="7F3F4E86-B49E-7B4C-60B8-7C4F0529633A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CF23A172-5005-03D7-D698-769DC07DB0F0" name="Dostava_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>4351A3A4-80E8-1FFC-3F1F-6405B1F3868D</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AF2C03F9-43F1-2385-A1F8-7F4CF472C7C9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A27B36F9-C685-6A08-8734-C0D7720ECF44" name="Dostava_Kurirska_Sluzba_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>94267EF9-3736-CB76-F0FA-156261B8EA14</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2F407114-388A-B18F-EA9B-0F6F22EF7B35"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D5BA0B4D-88EA-DBCD-963C-9CD8AC077A2F" name="Dostava_Porudzbina_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>92B7776F-F244-4251-FF21-82E34CA20051</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AF2C03F9-43F1-2385-A1F8-7F4CF472C7C9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

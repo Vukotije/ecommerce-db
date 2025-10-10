@@ -1,0 +1,112 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3E0F0AC6-8EB2-90B0-90C0-B5ADEFD37FB2" name="Cenovnik_Dostave">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>AC26DC39-55BF-AC87-851D-28155CC5EB69</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>cendo</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cena_dostave" id="62FB5C3F-774A-96C1-C128-FCC95B61D0F3">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>5F8E9782-E7A7-EC27-17F1-8A5FA3174AE6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="datum_kraja_vazenja" id="94D9F201-5AB2-D2A6-AD8F-64AE8671A4A2">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>FD69E750-2EC3-7DC6-46BD-711D5D56FDE7</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="datpva" id="6F4528C0-E938-7118-CFF6-A3A7392B6A2E">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>EB4BA25A-7203-1C7E-E697-0B1E9448261D</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dst" id="B77400A1-791D-9E9F-379B-1423BBCE6019">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>0C419BC7-B8DA-6BE5-DCBF-F5645E934444</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>64,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kurirska_Sluzba_id_sluzbe" id="28CF0728-468B-4596-E4D7-240F031F3B03">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>EAED081F-E8FB-38BF-D5A9-CB43270C1EC4</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EC2D22F5-1A01-847F-97E9-06BA3E249CF3" referredColumn="E8B8923C-092E-4C85-B9D6-E159E7E07645"/>
+</associations>
+</Column>
+<Column name="maks_tezina" id="6CF92099-4D0C-D47B-9B97-248D67F34B27">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>58685C3E-193A-392E-EA41-460AECE2FE64</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="300A9195-2A94-CEE6-6CB0-7F958C2A81B0" name="Cenovnik_Dostave_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>D64F564C-9DC2-4395-58F9-0D0A0FE64B9A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F4528C0-E938-7118-CFF6-A3A7392B6A2E"/>
+<colUsage columnID="28CF0728-468B-4596-E4D7-240F031F3B03"/>
+<colUsage columnID="B77400A1-791D-9E9F-379B-1423BBCE6019"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1015CC41-2BEC-8F90-4786-D2DF202F2CCA" name="Cenovnik_Dostave_Kurirska_Sluzba_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 20:06:05 UTC</createdTime>
+<generatorID>E5BA8E20-677A-429F-FB70-1D2096088B52</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="28CF0728-468B-4596-E4D7-240F031F3B03"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

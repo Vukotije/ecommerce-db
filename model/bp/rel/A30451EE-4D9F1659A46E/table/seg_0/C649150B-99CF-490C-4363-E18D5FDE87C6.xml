@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C649150B-99CF-490C-4363-E18D5FDE87C6" name="Cenovnik_Proizvoda">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>38C2A612-D300-A1E4-B66A-89AB54F1DFAF</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>cenpro</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Proizvod_id_proizvoda" id="28BA8FAC-701F-D641-087C-B5C441068831">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>2673EE60-1720-380E-8B52-A78C6952DDC6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AE1F49C3-CEC5-3452-1781-19F9A9A21E6D" referredColumn="325D4AC3-8F4D-1B81-959F-2694CB3987C9"/>
+</associations>
+</Column>
+<Column name="datpvaz" id="BB43E8BF-8451-418D-DC12-4D5FF69441CF">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>61477148-A02C-4E73-8925-BD0BC0A6EA08</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="datum_kraja_vazenja" id="98ADE989-00A0-2355-089C-942DB8B97CDB">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>F571D636-5757-FAB7-2A1B-CD27B5455ADB</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Cena" id="AF411101-5289-2449-2954-AB0ABFDE284D">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>AD8EEFB4-6AEF-0023-A176-07985CE8ECE6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3D92A8DA-FB94-92DC-FBD6-6201E9B22550" name="Cenovnik_Proizvoda_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>A8C6E9E8-892D-55A4-DFB5-9306395A1D7C</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BB43E8BF-8451-418D-DC12-4D5FF69441CF"/>
+<colUsage columnID="28BA8FAC-701F-D641-087C-B5C441068831"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C8AE3957-8F25-C62E-06D6-B91601185755" name="Cenovnik_Proizvoda_Proizvod_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>AB06FADA-6A11-7880-C0D4-E2DA209A77DB</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="28BA8FAC-701F-D641-087C-B5C441068831"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

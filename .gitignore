@@ -1,0 +1,19 @@
+# Oracle SQL Data Modeler - ignore user/local metadata
+*.local
+*.bak
+*.tmp
+*.log
+
+# Ignore auto-generated diagram layout files
+**/Diagrams.local
+**/layout/*
+**/logs/*
+**/tmp/*
+
+# Reports output folders (generated automatically)
+**/reports/*
+
+# OS / Editor trash
+.DS_Store
+Thumbs.db
+~$*

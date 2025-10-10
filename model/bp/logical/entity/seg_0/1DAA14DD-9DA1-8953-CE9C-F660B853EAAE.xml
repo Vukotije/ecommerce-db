@@ -1,0 +1,123 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1DAA14DD-9DA1-8953-CE9C-F660B853EAAE" name="Artikal">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>4D26F69E-CC89-925F-291C-D0A93D07ED33</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_proizvoda" id="C6D627F3-C392-2FDB-A140-1A0F58836EB3">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:03:19 UTC</createdTime>
+<generatorID>A7AFF064-4D00-BCA0-F87A-D3784828B06D</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<referedAttribute>1B868A71-6F96-3C7E-2193-4D0BBB26BBEC</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="serijski_broj" id="A0FEAED2-62EF-DEFD-A97E-209EBFECFC61">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>42EE32F6-8D72-D5A6-802D-506583CA1255</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cena_dobavljanja" id="A71C5616-B3F4-1DF7-50B3-A481D067D0BB">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>65501294-7E54-B9C3-1A41-8FDB9620768E</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="datum_nabavke" id="A6CC0919-960E-05AB-27E8-C3F6D1FCEADA">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>30D68CFF-DF9D-85DA-AD62-74318A303063</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="status_dostupnosti" id="5D3F539F-3A32-74EE-97B8-1BF8AB583219">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 07:45:27 UTC</createdTime>
+<generatorID>4EF702D3-F127-E3C0-6CDF-EA9F0C42A3F1</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<listOfValues>
+<valueDef value="dostupan" description=""/>
+<valueDef value="prodat" description=""/>
+<valueDef value="rezervisan" description=""/>
+</listOfValues>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pib" id="C47386BB-4A3D-E383-58AA-F4F98FC87210">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:18:06 UTC</createdTime>
+<generatorID>DCF46E45-8793-B2D1-1D9D-852FF5DD27E6</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<referedAttribute>394BC13B-94D8-1E6D-4673-AFCD50999E21</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="49533EF6-B56C-C756-16E6-804BFA48D68B" name="Artikal PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-12 15:10:32 UTC</createdTime>
+<ownerDesignName>bp</ownerDesignName>
+<engineerTo>
+<item key="A30451EE-8372-9505-DD37-4D9F1659A46E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<newElementsIDs>A0FEAED2-62EF-DEFD-A97E-209EBFECFC61,A7AFF064-4D00-BCA0-F87A-D3784828B06D</newElementsIDs>
+<usedAttributes>
+<attributeRef>A0FEAED2-62EF-DEFD-A97E-209EBFECFC61</attributeRef>
+<attributeRef>C6D627F3-C392-2FDB-A140-1A0F58836EB3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

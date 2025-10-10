@@ -1,0 +1,173 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="ADA803E5-8DB7-15BC-EA64-5633A1D97B04" name="Refundacija">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>81D4D9D7-4759-3BC9-8255-59A10650EAC0</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<abbreviation>rfnd</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idpor" id="D0EAE0AE-A081-6B5D-5ADD-21EF39DAF103">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>B9B85009-6562-39BD-C46C-1D4688477A4A</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7FE5D58A-1B49-BFB2-ED23-E31FA82258DC" referredColumn="1A064E18-F335-A16A-ACB7-D771F7D92FF8"/>
+</associations>
+</Column>
+<Column name="rbstv" id="C9F72BA3-5864-58C9-E1C7-A91EFAA8327F">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>84B23E35-24CA-2CC2-4988-5853382C6D0F</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7FE5D58A-1B49-BFB2-ED23-E31FA82258DC" referredColumn="C02D95C6-1404-3B63-6C85-A8720828DAC4"/>
+</associations>
+</Column>
+<Column name="datum_zahteva" id="6F1968D3-6CFD-A9C6-4991-C3771030D41E">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>C7F5616A-21EA-55CC-768A-8B245259DB3B</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="komentar_administratora" id="80A6EBC2-8A81-1B01-7DBE-025757299EA4">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>3A065E84-3BC9-BD59-EAE4-B42C4156E813</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>64,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="razlog" id="A2F9556E-1D89-EBFA-B0F3-8621BD54549E">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>FE8533AA-AD63-B606-B0E3-AD7C3E087DAE</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<listOfValues>
+<valueDef value="nezadovoljstvo" description=""/>
+<valueDef value="oštećenje" description=""/>
+<valueDef value="reklamacija" description=""/>
+</listOfValues>
+<ownDataTypeParameters>64,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status" id="ABDA4365-4A33-192C-5D12-A215497244D4">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>7DF139BD-85D3-E8B8-FD91-58487BF1DE3B</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<listOfValues>
+<valueDef value="izvršena" description=""/>
+<valueDef value="odbijena" description=""/>
+<valueDef value="odobrena" description=""/>
+<valueDef value="zatražena" description=""/>
+</listOfValues>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tip_refundacije" id="673AA246-A68A-0BFB-1903-30F1F60781A4">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>3FA8F5D8-DB85-6AF0-7531-D2BB710B1169</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<listOfValues>
+<valueDef value="povraćaj novca" description=""/>
+<valueDef value="zamena artikla" description=""/>
+</listOfValues>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Administrator_email" id="A739602D-30AD-9754-9D16-6B0E8F4F2AE0">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>451769A2-6CBA-C249-35EF-3CF5A2D13F5C</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8A36EB3E-F271-6447-95AF-4C16722A22AA" referredColumn="9BCADF64-D655-B287-0F83-1631AF542CB9"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FD06AA91-4499-A076-A77C-036667E437BF" name="Refundacija_PK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:00 UTC</createdTime>
+<generatorID>FAB0AA7D-9CE9-8DA8-7B5F-90270FF7A293</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D0EAE0AE-A081-6B5D-5ADD-21EF39DAF103"/>
+<colUsage columnID="C9F72BA3-5864-58C9-E1C7-A91EFAA8327F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A70E8131-7A99-686A-99F5-B531889748A0" name="Refundacija_Administrator_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>0332020B-362E-54BF-DA70-FAF5C71274D4</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A739602D-30AD-9754-9D16-6B0E8F4F2AE0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A2442FD4-8323-F122-3CCC-3069546EEF34" name="Refundacija_Stavka_Porudzbine_FK">
+<createdBy>vukan</createdBy>
+<createdTime>2025-10-16 12:32:01 UTC</createdTime>
+<generatorID>0B92889E-B93E-43F6-5FCC-65C022052F48</generatorID>
+<ownerDesignName>bp</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D0EAE0AE-A081-6B5D-5ADD-21EF39DAF103"/>
+<colUsage columnID="C9F72BA3-5864-58C9-E1C7-A91EFAA8327F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
